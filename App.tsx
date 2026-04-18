@@ -1,4 +1,5 @@
 import React, { useState, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { analyzeImageForLocation } from './services/geminiService';
 import ImageUploader from './components/ImageUploader';
 import AnalysisResult from './components/AnalysisResult';
@@ -146,6 +147,7 @@ const App: React.FC = () => {
           <p className="text-sm text-gray-500">Powered by Gemini AI. For educational and demonstrational purposes.</p>
         </footer>
       </div>
+      <Analytics />
     </div>
   );
 };
